@@ -1,4 +1,4 @@
-# My First Website
+# My First Website.
 
 A one-page "About Me" site, built while learning web development.
 
