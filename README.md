@@ -14,3 +14,4 @@ A one-page "About Me" site, built while learning web development.
 - Basic styling with CSS
 - Committing and pushing with Git
 - Publishing a site with GitHub Pages
+- hello 
