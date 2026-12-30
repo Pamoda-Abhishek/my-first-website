@@ -1,4 +1,4 @@
-# My First Website.
+# My First Website
 
 A one-page "About Me" site, built while learning web development.
 
@@ -14,8 +14,3 @@ A one-page "About Me" site, built while learning web development.
 - Basic styling with CSS
 - Committing and pushing with Git
 - Publishing a site with GitHub Pages
-<<<<<<< HEAD
-- hello 
-=======
-- what about you
->>>>>>> 822e377 (Add project cards)
